@@ -1,10 +1,22 @@
 
 <div align="center">
+  <img src="./assets/isaiah.png" width="80" alt="Isaiah's profile picture">
+
   <h1>my-skills</h1>
+
   <p>A collection of skills I've built to make AI agents a little less terrible at their jobs.</p>
+
   <a href="https://github.com/isaiahagi">
-    <img src="https://img.shields.io/badge/created%20by-isaiahagi-black?style=flat-square&logo=github" alt="Created by isaiahagi">
+    <img src="https://img.shields.io/badge/GitHub-isaiahagi-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   </a>
+  <a href="https://x.com/IsaiahSrc">
+    <img src="https://img.shields.io/badge/X-@IsaiahSrc-000000?style=flat-square&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://isaiahboyd.xyz">
+    <img src="https://img.shields.io/badge/Portfolio-isaiahboyd.xyz-181717?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+
+  <p><sub>Less slop. Better results.</sub></p>
 </div>
 
 <hr>
